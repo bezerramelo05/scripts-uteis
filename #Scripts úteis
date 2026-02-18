@@ -1,0 +1,13 @@
+Coleção de scripts simples para facilitar tarefas comuns no Linux, criadas a partir de necessidades reais do dia a dia.
+
+#Exemplos de scripts
+-Backup de pastas importantes
+-Atualização e limpeza do sistema
+-Organização básica de arquivos
+-Automatização de tarefas repetitivas
+
+#Objetivo
+Criar soluções simples, legíveis e reutilizáveis, priorizando clareza ao invés de complexidade.
+
+#Público
+Usuários comuns, iniciantes e intermediários que querem entender o que seus scripts fazem, não apenas executá-los.
